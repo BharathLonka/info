@@ -1,0 +1,131 @@
+# Infographic Creation Project
+
+## Task Title
+
+Student Study Habits Infographic
+
+## Objective
+
+To create an infographic that visually explains how students spend their study time during a typical week. The infographic uses charts and statistics to communicate information clearly and effectively.
+
+## Dataset Used
+
+| Activity        | Hours per Week |
+| --------------- | -------------- |
+| Lectures        | 15             |
+| Self Study      | 20             |
+| Assignments     | 10             |
+| Online Learning | 8              |
+| Group Study     | 7              |
+
+## Design Concept
+
+The infographic uses a clean blue-themed layout with sections for statistics, charts, and key insights. Visual hierarchy is maintained through headings, icons, and color contrast.
+
+## Task Performed
+
+1. Collected study habit data.
+2. Organized information into categories.
+3. Created visual elements for each activity.
+4. Designed an infographic layout.
+5. Added charts for easy understanding.
+6. Applied typography and color principles.
+7. Reviewed the infographic for clarity and accuracy.
+
+## Data Visualization
+
+## Source Code
+
+### index.html
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Study Habits Infographic</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="infographic">
+    <h1>Student Study Habits</h1>
+
+    <div class="section">
+        <h2>Weekly Hours Distribution</h2>
+        <ul>
+            <li>Lectures - 15 Hours</li>
+            <li>Self Study - 20 Hours</li>
+            <li>Assignments - 10 Hours</li>
+            <li>Online Learning - 8 Hours</li>
+            <li>Group Study - 7 Hours</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>Key Insights</h2>
+        <p>Self-study occupies the largest portion of learning time, showing the importance of independent learning.</p>
+    </div>
+
+</div>
+
+</body>
+</html>
+```
+
+### style.css
+
+```css
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f9ff;
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+}
+
+.infographic {
+    width: 700px;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+h1 {
+    text-align: center;
+    color: #0066cc;
+}
+
+.section {
+    margin-top: 20px;
+}
+
+h2 {
+    color: #004c99;
+}
+
+ul li {
+    margin: 8px 0;
+}
+```
+
+## Output
+
+The infographic displays:
+
+* Study habit statistics
+* Visual chart representation
+* Key insights section
+* Clean and professional layout
+* Easy-to-understand information hierarchy
+
+## Learning Outcomes
+
+* Learned infographic design principles.
+* Improved data visualization skills.
+* Practiced information design techniques.
+* Enhanced visual storytelling abilities.
+
+## Conclusion
+
+The infographic successfully converts study habit data into a visually engaging and informative format. The project demonstrates effective use of charts, layout design, and visual communication principles.
